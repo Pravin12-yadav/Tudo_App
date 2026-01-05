@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 80vh;
+    background: linear-gradient(to left, red, violet);
+}
+
+.box {
+    height: 500px;
+    width: 500px;
+    background-color: white;
+    margin: 0px auto;
+    margin-top: 100px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 5px 3px black;
+    padding: 10px;
+}
+
+.box h1 {
+    font-size: 30px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.box input {
+    border: 2px solid black;
+    font-size: 20px;
+    width: 410px;
+}
+/* 
+.list-item ul {
+    
+} */
+
+.list-item li {
+    margin-top: 8px;
+    background-color: violet;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    font-weight: 500;
+    font-size: 20px;
+    width:47sd0px;
+    margin-left: -25px;
+    list-style: none;
+    word-break: break-all;
+}
+#addItem button{
+    margin-left: 315px !important;
+    background-color: blue;
+    color:white;
+    border-radius: 10px;
+    width: 80px;
+}
+#del{
+    margin-left: 200px;
+}
